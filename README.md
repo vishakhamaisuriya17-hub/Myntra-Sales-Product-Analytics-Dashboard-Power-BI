@@ -247,7 +247,7 @@ Myntra-Sales-Product-Analytics/
 
 **Vishakha Maisuriya**
 
-GitHub: vishakhamaisuriya17-hub
+GitHub: [vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
 
 ## Disclaimer
 
