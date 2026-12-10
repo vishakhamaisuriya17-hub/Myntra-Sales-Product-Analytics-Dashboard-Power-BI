@@ -247,7 +247,7 @@ Myntra-Sales-Product-Analytics/
 
 **Vishakha Maisuriya**
 
-GitHub Repository: [Myntra-Sales-Product-Analytics-Dashboard-Power-BI](https://github.com/vishakhamaisuriya17-hub/Myntra-Sales-Product-Analytics-Dashboard-Power-BI)
+GitHub: vishakhamaisuriya17-hub
 
 ## Disclaimer
 
