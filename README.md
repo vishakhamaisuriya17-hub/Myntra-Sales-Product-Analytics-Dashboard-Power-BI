@@ -24,6 +24,16 @@ The Product Analysis page focuses on product mix, inventory, and revenue. It inc
 
 ---
 
+## Project Repository
+
+[Myntra Sales & Product Analytics Dashboard — Power BI](https://github.com/vishakhamaisuriya17-hub/Myntra-Sales-Product-Analytics-Dashboard-Power-BI)
+
+Clone the repository:
+
+```bash
+git clone https://github.com/vishakhamaisuriya17-hub/Myntra-Sales-Product-Analytics-Dashboard-Power-BI.git
+```
+
 ## Project Overview
 
 This project was developed in Microsoft Power BI Desktop as an interactive ecommerce analytics report. The report is organized into two pages so that sales performance and product-level analysis can be explored separately while maintaining the same design language.
@@ -237,7 +247,7 @@ Myntra-Sales-Product-Analytics/
 
 **Vishakha Maisuriya**
 
-GitHub: [vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
+GitHub Repository: [Myntra-Sales-Product-Analytics-Dashboard-Power-BI](https://github.com/vishakhamaisuriya17-hub/Myntra-Sales-Product-Analytics-Dashboard-Power-BI)
 
 ## Disclaimer
 
