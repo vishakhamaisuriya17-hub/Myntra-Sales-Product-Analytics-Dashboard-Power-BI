@@ -5,10 +5,10 @@ An interactive Power BI project that explores Myntra-style ecommerce sales, orde
 ## Dashboard Preview
 
 ### Sales Overview
-![Myntra Sales Overview Dashboard](sales_overview.webp)
+![Myntra Sales Overview Dashboard](Screen Shorts/sales_overview.png)
 
 ### Product Analysis
-![Myntra Product Analysis Dashboard](product_analysis.webp)
+![Myntra Product Analysis Dashboard](Screen Shorts/sales_overview.png)
 
 > **Tip:** Upload the two dashboard preview images to the root of your GitHub repository using the filenames `sales_overview.webp` and `product_analysis.webp` so the images render correctly.
 
