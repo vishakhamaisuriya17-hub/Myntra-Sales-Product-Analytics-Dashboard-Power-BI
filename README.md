@@ -26,7 +26,7 @@ The Product Analysis page focuses on product mix, inventory, and revenue. It inc
 
 ## Project Repository
 
-[Myntra Sales & Product Analytics Dashboard — Power BI](https://github.com/vishakhamaisuriya17-hub/Myntra-Sales-Product-Analytics-Dashboard-Power-BI)
+[Myntra Sales & Product Analytics Dashboard — Power BI](https://github.com/vishakhamaisuriya17-hub/Myntra-Sales-Product-Analytics-Dashboard-Power-BI.git)
 
 Clone the repository:
 
