@@ -1,112 +1,216 @@
-# Myntra Sales & Product Analytics Dashboard | Power BI
+# Myntra Sales & Product Analytics Dashboard
 
-An interactive Power BI project that explores Myntra-style ecommerce sales, order trends, product inventory, brand performance, and customer order outcomes through a visually engaging two-page dashboard.
+### Interactive Ecommerce Dashboard | Microsoft Power BI
+
+A two-page Power BI dashboard created to explore ecommerce sales, order performance, brand and category trends, product distribution, inventory by size, revenue performance, and order status. The report combines multiple CSV datasets with interactive slicers, KPI cards, charts, tables, page navigation, and a consistent Myntra-inspired visual design.
+
+---
 
 ## Dashboard Preview
 
-### Sales Overview
-![Myntra Sales Overview Dashboard](Screen Shorts/sales_overview.png)
+### Page 1 — Sales Overview
 
-### Product Analysis
-![Myntra Product Analysis Dashboard](product_analysis.webp)
+![Myntra Sales Overview Dashboard](Screen%20Shorts/sales_overview.png)
 
-> **Tip:** Upload the two dashboard preview images to the root of your GitHub repository using the filenames `sales_overview.webp` and `product_analysis.webp` so the images render correctly.
+The Sales Overview page presents the main sales and order performance indicators. It includes Total Orders and Total Revenue KPI cards, trend visuals, an Orders by City Tier donut chart, an Orders by Category column chart, and an Orders by Brand horizontal bar chart. Brand, Category, and City Tier slicers allow the report to be explored interactively.
+
+### Page 2 — Product Analysis
+
+![Myntra Product Analysis Dashboard](Screen%20Shorts/product_analysis.png)
+
+The Product Analysis page focuses on product mix, inventory, and revenue. It includes Product Distribution, Size-Wise Inventory, Brand Performance by Revenue, City Tier Analysis by Revenue, a Top 10 Products by Revenue table, and Order Status Distribution. KPI cards display Total Products and Total Orders.
+
+> **Screenshot folder:** The image paths above expect the screenshots to be stored in a folder named `Screen Shorts` at the repository root. Use the exact filenames `sales_overview.png` and `product_analysis.png`. If your second screenshot uses a different filename, change that image path to match it.
 
 ---
 
 ## Project Overview
 
-This project presents ecommerce order and product data in an interactive Power BI report. It brings sales performance and product-level analysis together so users can explore key business metrics, compare categories and brands, review city-tier results, and understand inventory and order status.
+This project was developed in Microsoft Power BI Desktop as an interactive ecommerce analytics report. The report is organized into two pages so that sales performance and product-level analysis can be explored separately while maintaining the same design language.
 
-The report is organized into two pages:
+### Report Pages
 
-- **Sales Overview** — focuses on order and revenue KPIs, city-tier distribution, category performance, and brand-wise order comparison.
-- **Product Analysis** — focuses on product distribution, size-wise inventory, brand revenue performance, city-tier revenue analysis, top products, and order-status distribution.
-
-## Dashboard Pages & Visuals
-
-### 1. Sales Overview
-
-| Visual / KPI | What it shows |
+| Page | Main focus |
 |---|---|
-| Total Orders | Overall order count |
-| Total Revenue | Revenue generated from orders |
-| Orders by City Tier | Order share across Tier 1, Tier 2, and Tier 3 cities |
-| Orders by Category | Order volume by product category |
-| Orders by Brand | Brand-wise order comparison |
-| Brand, Category, and City Tier slicers | Interactive filters to explore selected segments |
+| Sales Overview | Order and revenue KPIs, sales trends, orders by city tier, orders by category, and orders by brand |
+| Product Analysis | Product distribution, size-wise inventory, brand revenue, city-tier revenue, top products by revenue, and order-status distribution |
 
-### 2. Product Analysis
+## Page 1 — Sales Overview
 
-| Visual / KPI | What it shows |
+The first page provides a consolidated view of order and revenue performance.
+
+### KPI Cards
+
+- **Total Orders** — displays the overall order count.
+- **Total Revenue** — displays the revenue generated in the dataset.
+
+### Trend Visuals
+
+- A trend visual is placed with the Total Orders KPI.
+- A separate trend visual is placed with the Total Revenue KPI.
+- The trend visuals use pink and purple accents to match the report theme.
+
+### Charts
+
+| Chart | Visual type | Description |
+|---|---|---|
+| Orders by City Tier | Donut chart | Displays the share of orders across city tiers |
+| Orders by Category | Clustered column chart | Compares order volume across product categories |
+| Orders by Brand | Horizontal bar chart | Compares order volume across brands |
+
+### Interactive Slicers
+
+The Sales Overview page includes slicers for:
+
+- **Brand** — filter the report by brand.
+- **Category** — filter the report by product category.
+- **City Tier** — filter the report by city tier.
+
+The slicers are intended to interact with the report visuals so users can explore different selections.
+
+## Page 2 — Product Analysis
+
+The second page provides a more detailed view of the product catalog, inventory, revenue contribution, and order fulfilment status.
+
+### Charts and Visuals
+
+| Visual | Visual type | Description |
+|---|---|---|
+| Product Distribution | Donut chart | Shows the product mix across categories |
+| Size-Wise Inventory | Clustered column chart | Compares inventory quantities by size |
+| Brand Performance (Revenue) | Horizontal bar chart | Compares revenue generated by brands |
+| City Tier Analysis (Revenue) | Clustered column chart | Compares revenue across city tiers |
+| Top 10 Products by Revenue | Table | Displays leading products with product name, brand, revenue, total orders, and category |
+| Order Status Distribution | Donut chart | Displays the distribution of order statuses |
+
+### KPI Cards
+
+- **Total Products** — displays the total product count represented in the catalog.
+- **Total Orders** — displays the total order count represented in the report.
+
+### Page Navigation
+
+- A navigation button on the Sales Overview page opens Product Analysis.
+- A **Back to Page 1** button on Product Analysis returns to Sales Overview.
+
+## Data Sources
+
+The report uses the following CSV datasets:
+
+| Dataset file | Role in the project |
 |---|---|
-| Product Distribution | Product mix across categories |
-| Size-Wise Inventory | Inventory quantity by size |
-| Brand Performance (Revenue) | Revenue comparison across brands |
-| City Tier Analysis (Revenue) | Revenue by city tier |
-| Top 10 Products by Revenue | Highest-revenue products with brand, category, orders, and revenue |
-| Order Status Distribution | Delivered, cancelled, returned, and shipped order breakdown |
-| Total Products | Product count KPI |
-| Total Orders | Order count KPI |
+| `myntra_orders_master.csv` | Main order dataset for sales and order analysis |
+| `myntra_summer_orders.csv` | Summer-season order dataset |
+| `myntra_winter_orders.csv` | Winter-season order dataset |
+| `myntra_festive_orders.csv` | Festive-season order dataset |
+| `myntra_product_catalog.csv` | Product catalog and size-wise inventory information |
+| `myntra_web_catalog.csv` | Product web catalog, including rating and review information |
 
-## Key Features
+### Main Order Dataset Fields
 
-- Two-page Power BI dashboard with a consistent Myntra-inspired pink and purple theme.
-- KPI cards for order and revenue performance.
-- Interactive slicers for brand, category, and city tier.
-- Category and brand comparisons using charts.
-- Product inventory analysis by size.
-- Revenue analysis by brand and city tier.
-- Top 10 product revenue table.
-- Order-status distribution analysis.
-- Dashboard navigation between Sales Overview and Product Analysis.
-- Data labels, chart titles, and formatted revenue/order values for easier reading.
+The order datasets contain the following fields:
 
-## Dataset Files
-
-This repository project uses the following CSV datasets:
-
-| File | Description |
+| Field | Description |
 |---|---|
-| `myntra_orders_master.csv` | Main order-level dataset containing 180,000 records and 18 fields |
-| `myntra_summer_orders.csv` | Seasonal summer orders dataset |
-| `myntra_winter_orders.csv` | Seasonal winter orders dataset |
-| `myntra_festive_orders.csv` | Festive-season orders dataset |
-| `myntra_product_catalog.csv` | Product catalog with SKU, brand, category, base price, size inventory, and season |
-| `myntra_web_catalog.csv` | Product web catalog with SKU, product details, ratings, and review counts |
-
-### Main Order Fields
-
-The order datasets include:
-
-`Order_ID`, `SKU`, `Brand_Name`, `Product_Name`, `Category`, `Gender`, `Order_Date`, `Delivered_Date`, `City`, `City_Tier`, `Order_Status`, `Return_Flag`, `Quantity`, `Selling_Price`, `Gross_Merchandise_Value`, `Discount`, `Net_Revenue`, and `Payment_Mode`.
+| `Order_ID` | Order identifier |
+| `SKU` | Product SKU |
+| `Brand_Name` | Brand name |
+| `Product_Name` | Product name |
+| `Category` | Product category |
+| `Gender` | Gender segment |
+| `Order_Date` | Order date |
+| `Delivered_Date` | Delivery date |
+| `City` | City |
+| `City_Tier` | City tier |
+| `Order_Status` | Current order status in the dataset |
+| `Return_Flag` | Return indicator |
+| `Quantity` | Quantity ordered |
+| `Selling_Price` | Selling price |
+| `Gross_Merchandise_Value` | Gross merchandise value |
+| `Discount` | Discount amount |
+| `Net_Revenue` | Net revenue |
+| `Payment_Mode` | Payment method |
 
 ### Product Catalog Fields
 
-The product catalog includes SKU and product information, brand, gender, category, product name, base price, inventory columns by size (`XS`, `S`, `M`, `L`, `XL`), and season.
+The product catalog includes:
+
+`SKU`, `Brand_Name`, `Gender`, `Category`, `Product_Name`, `Base_Price`, `XS`, `S`, `M`, `L`, `XL`, and `Season`.
+
+The size columns are used for size-wise inventory analysis.
 
 ### Web Catalog Fields
 
-The web catalog includes SKU, product name, brand, category, web rating, and review count.
+The web catalog includes:
 
-> The datasets are project datasets provided with this dashboard. Treat the figures as dataset-based analysis, not as official live Myntra business reporting.
+`SKU`, `Product_Name`, `Brand_Name`, `Category`, `Web_Rating`, and `Review_Count`.
+
+---
+
+## Data Preparation & Power BI Development
+
+The project brings together multiple CSV sources and presents the information through a Power BI report.
+
+The development work includes:
+
+1. Importing the order, seasonal order, product catalog, and web catalog CSV files into Power BI.
+2. Preparing the data for report visuals using Power BI's data preparation workflow.
+3. Using order fields such as brand, category, city tier, quantity, order status, and net revenue in the analysis.
+4. Using product catalog size fields for inventory-by-size reporting.
+5. Creating KPI cards and chart-based views for order, revenue, product, and inventory analysis.
+6. Applying formatting to chart titles, axes, labels, legends, and data values for readability.
+7. Adding interactive slicers to the Sales Overview page.
+8. Adding navigation buttons to move between the two report pages.
+9. Applying a consistent dashboard theme across both pages.
+
+## Dashboard Design & Formatting
+
+The report follows a Myntra-inspired visual style.
+
+### Theme and Colors
+
+| Design element | Color |
+|---|---|
+| Primary pink | `#E6007E` |
+| Hot pink | `#F72585` |
+| Purple | `#8700A8` |
+| Deep purple | `#4A0072` |
+| Dark text | `#2D004D` |
+| Light pink | `#F5C7E3` |
+| White card background | `#FFFFFF` |
+
+### Design Elements
+
+- Pink, purple, and white color palette.
+- Consistent report header styling on both pages.
+- Rounded visual containers and card-style layouts.
+- KPI cards with icons and prominent values.
+- Pink-to-purple gradient title banners for key charts.
+- Brand and category chart formatting for clear comparisons.
+- Data labels and axis titles to improve readability.
+- Left-side navigation area with Page 1, Page 2, and Filters icons.
+- Matching background design across both report pages.
 
 ## Tools & Technologies
 
-- **Microsoft Power BI Desktop** — dashboard development and visualization
-- **CSV datasets** — data source files
-- **Power Query** — data loading and transformation within Power BI
-- **DAX** — KPI and analytical measures
-- **Data visualization** — cards, bar charts, column charts, donut charts, and tables
+| Tool / Technology | Usage |
+|---|---|
+| Microsoft Power BI Desktop | Dashboard creation and report design |
+| Power Query | Data import and preparation |
+| DAX | Measures and KPI calculations |
+| CSV | Source data files |
+| Power BI Visuals | KPI cards, donut charts, bar charts, column charts, slicers, and tables |
 
-## How to Open the Project
+## How to View the Project
 
 1. Download or clone this repository.
-2. Install **Power BI Desktop**.
+2. Install Microsoft Power BI Desktop.
 3. Open `myntra_project.pbix`.
-4. If Power BI prompts you to update data source paths, browse to the CSV files included in the repository.
-5. Select **Refresh** to load the data.
-6. Use the report slicers and page navigation buttons to explore the dashboard.
+4. If Power BI requests updated data-source locations, locate the CSV files included in the repository.
+5. Refresh the report data if required.
+6. Open **Sales Overview** to explore order and revenue performance.
+7. Open **Product Analysis** to explore product, inventory, and order-status details.
+8. Use the slicers and page navigation buttons to interact with the report.
 
 ## Repository Structure
 
@@ -114,33 +218,27 @@ The web catalog includes SKU, product name, brand, category, web rating, and rev
 Myntra-Sales-Product-Analytics/
 │
 ├── myntra_project.pbix
+│
 ├── myntra_orders_master.csv
 ├── myntra_summer_orders.csv
 ├── myntra_winter_orders.csv
 ├── myntra_festive_orders.csv
 ├── myntra_product_catalog.csv
 ├── myntra_web_catalog.csv
-├── sales_overview.webp
-├── product_analysis.webp
+│
+├── Screen Shorts/
+│   ├── sales_overview.png
+│   └── product_analysis.png
+│
 └── README.md
 ```
-
-## Business Questions Explored
-
-- How many orders and how much revenue are represented in the dataset?
-- Which product categories generate the most orders?
-- Which brands lead in order volume and revenue?
-- How are orders and revenue distributed across city tiers?
-- How is product inventory distributed across sizes?
-- Which products contribute the most revenue?
-- What is the distribution of delivered, shipped, cancelled, and returned orders?
 
 ## Author
 
 **Vishakha Maisuriya**
 
-- GitHub: [vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
+GitHub: [vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
 
 ## Disclaimer
 
-This is a portfolio and data-analytics project built using the included datasets. It is not affiliated with Myntra and does not represent official company data or live business performance.
+This is an independent portfolio project created for learning and demonstrating data analytics and Power BI dashboard development. It uses the datasets included in this repository and is not affiliated with Myntra. The report should not be considered official Myntra reporting or live company data.
